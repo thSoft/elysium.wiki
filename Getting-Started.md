@@ -23,6 +23,7 @@
 ### Tests ###
 
   * Run the **Elysium Tests** launch configuration
+    * Some of the integration tests are known to fail until [#49](https://github.com/thSoft/elysium/issues/49) is resolved
 
 ### Debugging ###
 

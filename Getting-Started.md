@@ -32,7 +32,7 @@
 ## Contributing ##
 
   * [Fork the repository](https://help.github.com/articles/fork-a-repo)
-  * [Add it as a remote and check it out](https://help.github.com/articles/adding-a-remote)
+  * [Add it as a remote and check it out](https://help.github.com/articles/configuring-a-remote-for-a-fork/)
   * [Keep your fork always in sync](https://help.github.com/articles/syncing-a-fork)
     * If there are compile errors after a merge, restart Eclipse to have the Oomph setup run again
   * [Propose your changes](https://help.github.com/articles/creating-a-pull-request)

@@ -13,6 +13,7 @@
     * Installation location: an arbitrary directory
     * LilyPond executable location: full path of LilyPond binary on your system
     * Target Platform: Luna
+  * Note: if Git cloning fails with [this error message](https://bugs.openjdk.java.net/browse/JDK-8046686), run the installed Eclipse as administrator
 
 ## Running ##
 

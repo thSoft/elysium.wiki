@@ -2,12 +2,12 @@
 
 ## Getting the source ##
 
-  * Download **[Oomph](https://wiki.eclipse.org/Eclipse_Oomph_Installer)** and run it
+  * Download **[Oomph](https://wiki.eclipse.org/Eclipse_Oomph_Installer)** and run it in advanced mode
   * Product
     * Select **Eclipse DSL Tools**
     * Product Version: Luna
   * Projects
-    * Add project to catalog with resource URI `https://raw.githubusercontent.com/thSoft/elysium/master/Elysium.setup`
+    * Add project to catalog **Github.com** with resource URI `https://raw.githubusercontent.com/thSoft/elysium/master/Elysium.setup`
     * Double-click project **Elysium**
   * Variables
     * Installation location: an arbitrary directory

@@ -29,7 +29,7 @@
 
 ### Debugging ###
 
-  * To visualize the semantic & node model, I recommend the excellent **Xtext tools**, installable from http://xtexttools.olibutzki.cloudbees.net
+  * To visualize the semantic & node model, use the Semantic/Node Model Outline views
 
 ## Contributing ##
 

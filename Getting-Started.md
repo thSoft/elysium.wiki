@@ -14,7 +14,9 @@
     * LilyPond executable location: full path of LilyPond binary on your system
     * Target Platform: Luna
   * Note: if Git cloning fails with [this error message](https://bugs.openjdk.java.net/browse/JDK-8046686), run the installed Eclipse as administrator
-  * Run `GenerateLilyPond.mwe2` as MWE2 workflow
+  * In the installed Eclipse:
+    * Wait for the setup to finish
+    * Run `GenerateLilyPond.mwe2` as MWE2 workflow
 
 ## Running ##
 

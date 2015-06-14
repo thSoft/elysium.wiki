@@ -37,3 +37,4 @@
 
   * Follow the [GitHub instructions for collaboration](https://help.github.com/articles/fork-a-repo)
   * If there are compile errors after a merge, restart Eclipse to have the Oomph setup run again
+  * If `LilyPond.xtext` or `GenerateLilyPond.mwe2` changed, regenerate the language infrastructure

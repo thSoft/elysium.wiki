@@ -2,8 +2,8 @@
     * Project founder
   * **[Alexander Nittka](https://github.com/nittka)**
     * Developer
-  * **Wernke zur Borg**
-    * Developer
+  * **[Wernke zur Borg](https://github.com/wzurborg)**
+    * Grammar consultant
   * **[Yusuke Kamiyamane](https://github.com/yusukekamiyamane)**
     * [Fugue Icon Set](https://github.com/yusukekamiyamane/fugue-icons)
   * **[Bertalan Fodor](https://github.com/briff)**

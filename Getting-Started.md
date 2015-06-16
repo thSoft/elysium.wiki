@@ -1,6 +1,6 @@
 # Getting Started for Developers #
 
-## Getting the source ##
+## Get the source ##
 
   * Download **[Oomph](https://wiki.eclipse.org/Eclipse_Oomph_Installer)** and run it in advanced mode
   * Product
@@ -18,7 +18,7 @@
     * Wait for the setup to finish
     * Run `GenerateLilyPond.mwe2` as MWE2 workflow
 
-## Running ##
+## Run ##
 
 ### Application ###
 
@@ -29,12 +29,19 @@
   * Run the **Elysium Tests** launch configuration
     * Some of the integration tests are known to fail until [#49](https://github.com/thSoft/elysium/issues/49) is resolved
 
-### Debugging ###
+### Debug ###
 
-  * To visualize the semantic & node model, use the Semantic/Node Model Outline views
+  * To visualize the semantic & node model, use the Semantic/Node Model Outline views [(more info)](https://github.com/OLibutzki/xtext.tools)
 
-## Contributing ##
+## Contribute ##
 
   * Follow the [GitHub instructions for collaboration](https://help.github.com/articles/fork-a-repo)
   * If there are compile errors after a merge, restart Eclipse to have the Oomph setup run again
   * If `LilyPond.xtext` or `GenerateLilyPond.mwe2` changed, regenerate the language infrastructure
+
+## Release ##
+
+  * Export > Deployable features
+    * select all features
+    * directory: directory of update site project
+  * Commit and push update site project

@@ -1,6 +1,6 @@
 # Getting Started for Developers #
 
-## Get the source ##
+## Setup ##
 
   * Download **[Oomph](https://wiki.eclipse.org/Eclipse_Oomph_Installer)** and run it in advanced mode
   * Product

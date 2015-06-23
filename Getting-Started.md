@@ -43,5 +43,6 @@
 
   * Export > Deployable features
     * select all features
-    * directory: directory of update site project
+    * Destination > Directory: directory of [update site project](https://bitbucket.org/thsoft/thsoft-update)
+    * Options > Categorize repository: select `category.xml`
   * Commit and push update site project

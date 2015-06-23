@@ -2,7 +2,7 @@
 
 ## Setup ##
 
-  * Download **[Oomph](https://wiki.eclipse.org/Eclipse_Oomph_Installer)** and run it in advanced mode
+  * Download **[Eclipse Installer](https://wiki.eclipse.org/Eclipse_Installer)** and run it in advanced mode
   * Product
     * Select **Eclipse DSL Tools**
     * Product Version: Luna
@@ -13,7 +13,7 @@
     * Installation location: an arbitrary directory
     * LilyPond executable location: full path of LilyPond binary on your system
     * Target Platform: Luna
-  * Note: if Git cloning fails with [this error message](https://bugs.openjdk.java.net/browse/JDK-8046686), run the installed Eclipse as administrator
+  * Note: if Git cloning fails with [this error message](https://bugs.openjdk.java.net/browse/JDK-8046686), you are using an outdated version of the installer. Update it, download the latest version or rename the executable (the name must not contain "installer", "setup" etc.; otherwise Windows User Account Control kicks in and messes up the installation process)
   * In the installed Eclipse:
     * Wait for the setup to finish
     * Run `GenerateLilyPond.mwe2` as MWE2 workflow

@@ -1,5 +1,3 @@
-# Getting Started for Developers #
-
 ## Setup ##
 
   * Download **[Eclipse Installer](https://wiki.eclipse.org/Eclipse_Installer)** and run it in advanced mode

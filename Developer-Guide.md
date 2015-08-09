@@ -42,6 +42,7 @@
     * select all features
     * Destination > Directory: directory of [update site project](https://bitbucket.org/thsoft/thsoft-update)
     * Options > Categorize repository: select `category.xml`
+  * Test the local update site
   * Commit and push update site project
   * Tag the commit
   * Bump versions

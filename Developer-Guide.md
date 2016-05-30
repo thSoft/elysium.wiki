@@ -11,9 +11,6 @@
     * Target Platform: Mars
     * LilyPond executable location: full path of LilyPond binary on your system
   * Note: if Git cloning fails with [this error message](https://bugs.openjdk.java.net/browse/JDK-8046686), you are using an outdated version of the installer. Update it, download the latest version or rename the executable (the name must not contain "installer", "setup" etc.; otherwise Windows User Account Control kicks in and messes up the installation process)
-  * In the installed Eclipse:
-    * Wait for the setup to finish
-    * Run `GenerateLilyPond.mwe2` as MWE2 workflow
 
 ## Run ##
 

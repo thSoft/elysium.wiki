@@ -40,6 +40,8 @@
     * Destination > Directory: directory of [update site project](https://bitbucket.org/thsoft/thsoft-update)
     * Options > Categorize repository: select `category.xml`
   * Test the local update site
+    * In a dedicated Eclipse instance, Check for updates
+    * Try all the features
   * Commit and push update site project
   * Tag the commit
   * Bump versions

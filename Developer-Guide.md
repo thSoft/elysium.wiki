@@ -21,11 +21,14 @@
 ### Tests ###
 
   * Run the **Elysium Tests** launch configuration
-    * Some of the integration tests are known to fail until [#93](/thSoft/elysium/issues/93) is resolved
 
 ### Debug ###
 
   * To visualize the semantic & node model, use the Semantic/Node Model Outline views [(more info)](https://github.com/OLibutzki/xtext.tools)
+
+## Build ##
+
+Run `build.sh`
 
 ## Contribute ##
 

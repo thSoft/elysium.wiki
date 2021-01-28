@@ -3,12 +3,12 @@
   * Download **[Eclipse Installer](https://wiki.eclipse.org/Eclipse_Installer)** and run it in advanced mode
   * Product
     * Select **Eclipse DSL Tools**
-    * Product Version: Oxygen
+    * Product Version: 2020-12
   * Projects
     * Add project to catalog **Github.com** with resource URI `https://raw.githubusercontent.com/thSoft/elysium/master/Elysium.setup`
     * Double-click project **Elysium**
   * Variables
-    * Target Platform: Oxygen
+    * Target Platform: 2020-12
     * LilyPond executable location: full path of LilyPond binary on your system
   * Note: if Git cloning fails with [this error message](https://bugs.openjdk.java.net/browse/JDK-8046686), you are using an outdated version of the installer. Update it, download the latest version or rename the executable (the name must not contain "installer", "setup" etc.; otherwise Windows User Account Control kicks in and messes up the installation process)
 

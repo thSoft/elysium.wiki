@@ -47,4 +47,4 @@ Run `build.sh`
     * Try all the features
   * Commit and push update site project
   * Tag the commit
-  * Bump versions
+  * Bump versions with `mvn org.eclipse.tycho:tycho-versions-plugin:set-version -DnewVersion=<new version>`
